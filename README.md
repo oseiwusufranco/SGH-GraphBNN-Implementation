@@ -177,7 +177,7 @@ Each full execution creates a configuration- and source-identified directory und
 
 **Preliminary citation — manuscript submitted to PLOS ONE; bibliographic publication details pending:**
 
-Osei-Wusu, F., Appiah, O., Mensah, P. K., Nimbe, P., & Donkoh, E. K. (2026). *Cached-Embedding Low-Rank Hamiltonian Bayesian Graph Learning for Scalable Uncertainty-Aware IoT Intrusion Detection* [Research implementation accompanying a manuscript submitted to PLOS ONE]. GitHub. https://github.com/oseiwusufranco/SGH-GraphBNN-Implementation
+Osei-Wusu, F., Appiah, O., Mensah, P. K., Nimbe, P., & Donkoh, E. K. (2026). *Cached-Embedding Low-Rank Hamiltonian Bayesian Graph Learning for Scalable Uncertainty-Aware IoT Intrusion Detection* [Research implementation accompanying a manuscript]. GitHub. https://github.com/oseiwusufranco/SGH-GraphBNN-Implementation
 
 ```bibtex
 @misc{oseiwusu2026sghgraphbnn,
