@@ -1,0 +1,11 @@
+# Versions used for the reported experiments (Python 3.13.18, CUDA 13.0).
+--extra-index-url https://download.pytorch.org/whl/cu130
+torch==2.14.1+cu130
+numpy==2.4.6
+pandas==2.2.3
+scikit-learn==1.6.1
+scipy==1.16.3
+arviz==0.22.0
+matplotlib==3.10.0
+joblib==1.6.0
+psutil>=5.9
